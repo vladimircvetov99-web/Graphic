@@ -1,0 +1,9 @@
+.wrapper {
+    display: flex;
+    gap: 40px;
+}
+
+canvas {
+    max-width: 900px;
+    max-height: 500px;
+}
